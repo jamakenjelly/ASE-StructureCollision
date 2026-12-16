@@ -1,0 +1,36 @@
+{
+  "StructureCollision": {
+    "Enabled": true,
+    "IgnoreStructures": [
+      "Cable",
+      "Pipe",
+      "C4Charge",
+      "ElectricJunction",
+      "ElectricalOutlet",
+      "Intake",
+      "PipeIntake",
+      "PipeHorizontal",
+      "PipeFlex",
+      "PipeIncline",
+      "PipeIntersection",
+      "Tap",
+      "WaterTap",
+      "Y",
+      "BearTrap",
+      "Bear",
+      "Rug",
+      "Leash",
+      "Ladder",
+      "Door",
+      "Doorframe",
+      "DoubleDoorframe",
+      "FishBasket",
+      "Fence"
+    ],
+    "MinHittablePercent": 13.0,
+    "ShowChatMessage": false,
+    "ChatSender": "Server",
+    "BuriedMessage": "{name} was buried in the rock, so it was returned to your inventory.",
+    "Debug": true
+  }
+}

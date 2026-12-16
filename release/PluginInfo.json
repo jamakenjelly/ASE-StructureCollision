@@ -1,0 +1,6 @@
+{
+  "FullName": "StructureCollision",
+  "Description": "Lets structures be placed against and into world collision (caves, cliffs). A moment after placement it checks whether a shot from the player's position could hit the structure, and hands it back to the player if it is buried in the rock.",
+  "Version": 1.0,
+  "MinApiVersion": 3.56
+}
